@@ -14,7 +14,7 @@ bot = telebot.TeleBot(
 english_next_message = set()
 
 model = WhisperModel(
-    "small",
+    "base",
     device="cpu",
     compute_type="int8",
     cpu_threads=os.cpu_count(),
