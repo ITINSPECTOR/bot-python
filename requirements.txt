@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+faster-whisper
+ctranslate2
+av
